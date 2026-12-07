@@ -78,3 +78,4 @@
 2026-11-30T12:13:55Z STEP 1-3 ok: researched, wrote, published roundups to both repos (customwinesandspirits commit a035522, kentuckybarrelcompany commit b5c1c8c)
 2026-11-30T12:19:26Z STEP 4 unverifiable: sandbox network policy blocks direct HTTPS to customwinesandspirits.com, kentuckybarrelcompany.com, and *.github.io (proxy 403 connect_rejected on all). Could not confirm live render; code pushed successfully to both repos' main branches (customwinesandspirits a035522/f3f050e, kentuckybarrelcompany b5c1c8c). GitHub Pages redeploy is expected to proceed normally; recommend operator spot-check the URLs manually.
 2026-12-07T12:07:31Z RUN START
+2026-12-07T12:07:43Z STEP 0.5 ok: no duplicate, latest week Nov 30 2026, publishing Dec 7 2026
