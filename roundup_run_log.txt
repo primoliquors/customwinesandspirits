@@ -80,3 +80,4 @@
 2026-12-07T12:07:31Z RUN START
 2026-12-07T12:07:43Z STEP 0.5 ok: no duplicate, latest week Nov 30 2026, publishing Dec 7 2026
 2026-12-07T12:11:14Z STEP 1-3 ok: researched, wrote, published Week of Dec 7 2026 to both repos; CWS commit b5d11a1, KBC commit 5e3a7a0
+2026-12-07T12:12:17Z STEP 4 ok: GitHub Pages deploy succeeded both repos (direct site fetch + github.io blocked by session egress proxy 403; verified via gh api actions/runs instead - CWS run 2026-12-07T12:11:17Z conclusion success, KBC run 2026-12-07T12:11:09Z conclusion success)
