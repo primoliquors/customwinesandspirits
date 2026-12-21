@@ -89,3 +89,4 @@
 2026-12-21T12:07:45Z RUN START
 2026-12-21T12:07:55Z STEP 0.5 ok: no duplicate week found, proceeding
 2026-12-21T12:11:11Z STEP 3 ok: customwinesandspirits roundup published and pushed (4 stories)
+2026-12-21T12:11:26Z STEP 3 ok: kentuckybarrelcompany roundup published and pushed (4 stories)
