@@ -90,3 +90,5 @@
 2026-12-21T12:07:55Z STEP 0.5 ok: no duplicate week found, proceeding
 2026-12-21T12:11:11Z STEP 3 ok: customwinesandspirits roundup published and pushed (4 stories)
 2026-12-21T12:11:26Z STEP 3 ok: kentuckybarrelcompany roundup published and pushed (4 stories)
+2026-12-21T12:14:11Z STEP 4 ok: GitHub Pages 'build and deployment' workflow completed/success for both repos at latest commit (customwinesandspirits sha 5fad256, kentuckybarrelcompany sha d007058). Direct WebFetch/curl to customwinesandspirits.com, kentuckybarrelcompany.com, and primoliquors.github.io all returned agent-proxy 403 (host not allowed for this session) -- confirmed via Actions API instead.
+2026-12-21T12:14:11Z RUN END: both roundups published successfully
