@@ -88,3 +88,4 @@
 2026-12-14T12:13:06Z STEP 4 ok: direct HTTPS to customwinesandspirits.com and kentuckybarrelcompany.com both blocked by sandbox egress proxy (403 connect_rejected, same as every prior run). GitHub Actions 'pages build and deployment' confirmed completed/success for both: CWS run for commit 1f9b1d3, KBC run for commit bdfd4b8. Verified published content via raw.githubusercontent.com/primoliquors/<repo>/main/roundup.html - both show 'Week of December 14, 2026' as the top heading. RUN COMPLETE.
 2026-12-21T12:07:45Z RUN START
 2026-12-21T12:07:55Z STEP 0.5 ok: no duplicate week found, proceeding
+2026-12-21T12:11:11Z STEP 3 ok: customwinesandspirits roundup published and pushed (4 stories)
